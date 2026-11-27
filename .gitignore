@@ -1,0 +1,9 @@
+.gradle/
+build/
+.idea/
+*.iml
+local.properties
+.DS_Store
+DELIVERY/
+web/node_modules/
+*.log

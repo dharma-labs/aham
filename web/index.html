@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>अहम् — AHAM</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" data-nav="home">
+    <svg class="mark" viewBox="0 0 108 108" aria-hidden="true">
+      <path d="M52,34 C44,20 26,18 22,32 C18,46 34,54 52,52 Z"/>
+      <path d="M56,34 C64,20 82,18 86,32 C90,46 74,54 56,52 Z"/>
+      <path d="M52,56 C42,58 36,70 42,76 C48,82 52,70 52,62 Z"/>
+      <path d="M56,56 C66,58 72,70 66,76 C60,82 56,70 56,62 Z"/>
+      <path d="M52.6,32 h2.8 v44 h-2.8 z"/>
+    </svg>
+    <span class="wordmark">अहम्</span>
+  </a>
+
+  <nav class="nav">
+    <button class="nav-item active" data-nav="home">Home</button>
+    <button class="nav-item" data-nav="explore">Explore</button>
+    <button class="nav-item" data-nav="library">Library</button>
+    <button class="nav-item" data-nav="settings">Settings</button>
+  </nav>
+
+  <button id="theme-toggle" class="theme-toggle" title="Toggle light / dark">LIGHT</button>
+</header>
+
+<main>
+  <section id="view-home" class="view active">
+    <div id="home-grid" class="grid"></div>
+  </section>
+
+  <section id="view-explore" class="view">
+    <div class="search-row">
+      <input id="search-input" type="search" placeholder="Search" autocomplete="off" />
+    </div>
+    <div id="search-grid" class="grid"></div>
+  </section>
+
+  <section id="view-library" class="view">
+    <p class="overline">Collection</p>
+    <h1>Library</h1>
+    <div class="rule"></div>
+    <ul id="library-list" class="library"></ul>
+    <p class="hint" id="library-empty">Nothing watched yet.</p>
+  </section>
+
+  <section id="view-settings" class="view">
+    <h1>Settings</h1>
+    <p class="overline">Service</p>
+    <ul id="services" class="library"></ul>
+    <p class="overline">Appearance</p>
+    <button id="theme-row" class="row-button">Black background, white text</button>
+    <p class="hint">AHAM · a quieter way to watch.<br/>Built by Dharmendra · GPL-3.0</p>
+  </section>
+</main>
+
+<div id="player" class="player hidden">
+  <div class="player-bar">
+    <button id="player-back" class="row-button">← Back</button>
+    <span id="player-title"></span>
+  </div>
+  <div class="player-stage"><iframe id="player-frame" allow="autoplay; encrypted-media" allowfullscreen></iframe></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
